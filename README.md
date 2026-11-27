@@ -111,5 +111,4 @@ Large Language Models through Question Complexity.*
 
 ## License
 
-Add a license of your choice (MIT is a common default) — GitHub can
-generate one for you when you create the repo.
+MIT
